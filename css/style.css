@@ -1,0 +1,44 @@
+.table-container {
+    background-color: #ffffff;
+    overflow-x: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+
+  table {
+    border-collapse: collapse;
+    white-space: nowrap;
+    font-size: 13px; /* Tamaño base adaptado a la imagen */
+  }
+
+  th, td {
+    border: 1px solid #a0a0a0;
+    padding: 2px 6px;
+    text-align: center;
+    vertical-align: middle;
+    height: 24px;
+  }
+
+  /* Colores de Fondo */
+  .bg-gray {
+    background-color: #e2e2e2;
+  }
+  
+  .bg-yellow {
+    background-color: #ffff99;
+  }
+  
+  .bg-green {
+    background-color: #00ff00;
+  }
+  
+  .bg-blue {
+    background-color: #4472c4;
+    color: #ffffff;
+  }
+
+  /* Tipografía y Alineación */
+  .bold { font-weight: bold; }
+  .text-left { text-align: left; }
+  .text-right { text-align: right; }
+  .text-red { color: #cc0000; }
+  .title-large { font-size: 18px; font-weight: bold; }

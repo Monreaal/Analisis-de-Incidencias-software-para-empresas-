@@ -1,0 +1,5 @@
+-Boton para agregar posiciones
+-Menu flotante se despliega despues de dar click
+-Los datos se guardan en la base de datos "utiliza como base el del inventario que tienes en la laptop"
+-imprimes datos en filas (tambien basate en lo que tienes en el inventario)
+-operaciones logicas que tambien se almacenan en la base de datos de manera recurrente (node.js) y se mantienen actualizadas en la tabla (h.totales,TNC, -$, $Neto)

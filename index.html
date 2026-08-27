@@ -1,0 +1,97 @@
+<html>
+  <head>
+    <title>My Website</title>
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+<div class="table-container">
+  <table>
+    <thead>
+      <!-- Fila 1: Encabezados Superiores -->
+      <tr>
+        <th rowspan="3" class="bg-gray bold">POSITION EN<br>FACTURACION<br>N</th>
+        <th rowspan="3" class="bg-gray bold">N LISTA DE A</th>
+        <th rowspan="3" class="bg-gray bold">Cobertura</th>
+        <th rowspan="3" class="bg-gray bold">Turno</th>
+        <th colspan="7" class="bg-gray text-left title-large" style="padding-left: 10px;">COBERTURA MENSUAL POR TURNOS</th>
+        <th colspan="7" class="bg-yellow text-right title-large" style="padding-right: 10px;">HORAS NO CUBIERTAS</th>
+        <th rowspan="3" class="bg-yellow bold">Horas Totales</th>
+        <th rowspan="3" class="bg-yellow bold">Importe a<br>Descontar</th>
+        <th rowspan="3" class="bg-green bold">NETO A<br>FACTURAR</th>
+        <th rowspan="3" class="bg-green bold">Turnos No<br>Cubiertos</th>
+      </tr>
+      
+      <!-- Fila 2: Días de la semana -->
+      <tr>
+        <th class="bg-gray">L</th>
+        <th class="bg-gray">M</th>
+        <th class="bg-gray">M</th>
+        <th class="bg-gray">J</th>
+        <th class="bg-gray">V</th>
+        <th class="bg-gray">S</th>
+        <th class="bg-gray">D</th>
+        <th class="bg-yellow">L</th>
+        <th class="bg-yellow">M</th>
+        <th class="bg-yellow">M</th>
+        <th class="bg-yellow">J</th>
+        <th class="bg-yellow">V</th>
+        <th class="bg-yellow">S</th>
+        <th class="bg-yellow">D</th>
+      </tr>
+      
+      <!-- Fila 3: Números (Días del mes) con advertencias y tachados visuales -->
+      <tr>
+        <th class="bg-gray">1</th>
+        <th class="bg-gray">2</th>
+        <th class="bg-gray">3</th>
+        <th class="bg-gray">4</th>
+        <th class="bg-gray">5</th>
+        <th class="bg-gray">6</th>
+        <th class="bg-gray">7</th>
+        <th class="bg-yellow">1</th>
+        <th class="bg-yellow">2</th>
+        <th class="bg-yellow">3</th>
+        <th class="bg-yellow">4</th>
+        <th class="bg-yellow">5</th>
+        <th class="bg-yellow">6</th>
+        <th class="bg-yellow">7</th>
+      </tr>
+    </thead>
+    
+    <tbody>
+      <!-- Fila de Datos Principal -->
+      <tr>
+        <td class="text-left">.../JEFE DE TUNO</td>
+        <td class="text-left" style="line-height: 1.1;">Jefe de Turno<br>EAP 1 - 3</td>
+        <td>24hrs L-V</td>
+        <td class="text-red bold">DIU</td>
+        
+        <!-- Datos de Cobertura -->
+        <td class="text-red bold">12</td>
+        <td class="text-red bold">12</td>
+        <td class="text-red bold">12</td>
+        <td class="text-red bold">12</td>
+        <td class="text-red bold">12</td>
+        <td class="text-red bold">0</td>
+        <td class="text-red bold">0</td>
+        
+        <!-- Datos Horas No Cubiertas -->
+        <td class="bg-blue bold">1</td>
+        <td class="text-red bold">1</td>
+        <td class="text-red bold">0</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        
+        <!-- Resultados Finales con advertencias y tachados -->
+        <td class="bold ">252.0</td>
+        <td class="text-right ">$ 29,269.29</td>
+        <td class="text-right text-red bold ">$ 34,286.88</td>
+        <td class="bold ">21</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+  </body>
+</html>
